@@ -37,3 +37,4 @@ while True:
     line_pitch.set_data(range(len(x_idx)), list(pitch_buf))
     ax.set_xlim(max(0,len(x_idx)-WINDOW), max(WINDOW,len(x_idx)))
     plt.pause(0.01)
+.
